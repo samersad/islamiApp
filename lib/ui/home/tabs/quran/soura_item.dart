@@ -26,7 +26,7 @@ class SouraItem extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(QuranResourse.englishQuranSuraList[index],style: AppStyles.bold20white,),
-            Text(QuranResourse.versesNumberList[index],style: AppStyles.bold14white,)
+            Text("${QuranResourse.versesNumberList[index]} Verses",style: AppStyles.bold14white,)
           ],
         ),
         Spacer(),

@@ -36,9 +36,6 @@ class _SoraDetailsState extends State<SoraDetails> {
         ),
         actions: [
           IconButton(onPressed: (){
-            Navigator.of(context).pushNamed(AppRoutes.soraDetailsRouteName,arguments: index,);
-          }, icon: Icon(Icons.numbers)),
-          IconButton(onPressed: (){
             Navigator.of(context).pushNamed(AppRoutes.soraDetails1RouteName,arguments: index,);
           }, icon: Icon(Icons.abc)),
         ],
