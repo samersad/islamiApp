@@ -38,6 +38,7 @@ class AppAssets {
   static const String Azkar4 = 'assets/images/Azkar4.png';
   static const String timeMute = 'assets/images/time_mute.png';
   static const String group_hadeth = 'assets/images/group_hadeth.png';
+  static const String timeBackground = 'assets/images/timeBackground.png';
 
 
 

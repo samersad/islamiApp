@@ -65,22 +65,19 @@ class _TimeTapState extends State<TimeTap> {
                 Container(
                   height:height* 0.35,
                   decoration: BoxDecoration(
-                    color: AppColors.primaryColor,
+                    image: DecorationImage(image: AssetImage(AppAssets.timeBackground),fit: BoxFit.fill),
                     borderRadius: BorderRadius.circular(40),
                   ),
                     child: Column(
                       children: [
                         Padding(
-                          padding:  EdgeInsets.symmetric(horizontal:  width*0.026),
+                          padding:  EdgeInsets.symmetric(horizontal:  width*0.04),
                           child: Row(
                             mainAxisAlignment: MainAxisAlignment.spaceBetween,
                             children: [
+                              Text("16 Jul,\n 2024",style: AppStyles.bold16white,),
                               Padding(
-                                padding:  EdgeInsets.symmetric(vertical:height*0.016 ),
-                                child: Text("16 Jul,\n 2024",style: AppStyles.bold16white,),
-                              ),
-                              Padding(
-                                padding:  EdgeInsets.symmetric(vertical:height*0.004 ),
+                                padding:  EdgeInsets.symmetric(vertical:height*0.02 ),
                                 child: Column(
                                   children: [
                                     Text("Pray Time",style: AppStyles.bold20blackWithOp71),
@@ -90,10 +87,7 @@ class _TimeTapState extends State<TimeTap> {
                                   ],
                                 ),
                               ),
-                              Padding(
-                                padding:  EdgeInsets.symmetric(vertical:height*0.016 ),
-                                child: Text("09 Muh,\n 1446",style: AppStyles.bold16white,),
-                              ),
+                              Text("09 Muh,\n 1446",style: AppStyles.bold16white,),
                             ],
                           ),
                         ),
@@ -107,9 +101,9 @@ class _TimeTapState extends State<TimeTap> {
                               separatorBuilder:(context, index) {
                                 return SizedBox(width: width*0.02,);
                               } ,
-                              itemCount: 5),
+                              itemCount: timeList.length),
                         ),
-                        SizedBox(height: height*0.021),
+                        SizedBox(height: height*0.01),
                         Row(
                           children: [
                             Expanded(
@@ -182,9 +176,12 @@ class _TimeTapState extends State<TimeTap> {
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
-          mainAxisAlignment: MainAxisAlignment.spaceAround,
+          //mainAxisAlignment: MainAxisAlignment.spaceAround,
           children: [
-            Text(title,style: AppStyles.bold20white,),
+            Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: Text(title,style: AppStyles.bold20white,),
+            ),
             Text(time,style: AppStyles.bold32white),
             Text(ampm,style: AppStyles.bold20white),
           ],
