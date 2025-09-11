@@ -90,7 +90,7 @@ class QuranTap extends StatelessWidget {
                   indent: width*0.10,
                 );
               }
-              , itemCount: QuranResourse.versesNumberList.length
+              , itemCount: QuranResourse.englishQuranSuraList.length
           ))
 
         ],

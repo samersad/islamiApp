@@ -5,6 +5,7 @@ import 'package:islami_app/ui/home/tabs/quran/quran_resourses.dart';
 import 'package:islami_app/ui/home/tabs/quran/sura_details/sura_content.dart';
 import 'package:islami_app/utils/app_assets.dart';
 import 'package:islami_app/utils/app_colors.dart';
+import 'package:islami_app/utils/app_routes.dart';
 import 'package:islami_app/utils/app_styles.dart';
 import 'package:islami_app/utils/app_theme.dart';
 
@@ -33,6 +34,14 @@ class _SoraDetailsState extends State<SoraDetails> {
         title: Text(QuranResourse.englishQuranSuraList[index],
         style: AppStyles.bold20primary,
         ),
+        actions: [
+          IconButton(onPressed: (){
+            Navigator.of(context).pushNamed(AppRoutes.soraDetailsRouteName,arguments: index,);
+          }, icon: Icon(Icons.numbers)),
+          IconButton(onPressed: (){
+            Navigator.of(context).pushNamed(AppRoutes.soraDetails1RouteName,arguments: index,);
+          }, icon: Icon(Icons.abc)),
+        ],
 
       ),
       body: Stack(

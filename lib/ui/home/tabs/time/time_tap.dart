@@ -1,6 +1,5 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_custom_clippers/flutter_custom_clippers.dart';
 import 'package:islami_app/utils/app_assets.dart';
 import 'package:islami_app/utils/app_colors.dart';
 import 'package:islami_app/utils/app_styles.dart';
@@ -78,7 +77,7 @@ class _TimeTapState extends State<TimeTap> {
                             children: [
                               Padding(
                                 padding:  EdgeInsets.symmetric(vertical:height*0.016 ),
-                                child: Text("16 Jul\n 2024",style: AppStyles.bold16white,),
+                                child: Text("16 Jul,\n 2024",style: AppStyles.bold16white,),
                               ),
                               Padding(
                                 padding:  EdgeInsets.symmetric(vertical:height*0.004 ),
@@ -93,7 +92,7 @@ class _TimeTapState extends State<TimeTap> {
                               ),
                               Padding(
                                 padding:  EdgeInsets.symmetric(vertical:height*0.016 ),
-                                child: Text("16 Jul\n 2024",style: AppStyles.bold16white,),
+                                child: Text("09 Muh,\n 1446",style: AppStyles.bold16white,),
                               ),
                             ],
                           ),
